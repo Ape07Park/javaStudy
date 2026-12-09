@@ -1,9 +1,5 @@
 package chepter5.thread.control.yield;
 
-import static chepter5.util.ThreadUtils.*;
-
-import chepter5.thread.start.HelloRunnable;
-
 public class YieldMain {
     
     static final int THREAD_COUNT = 1000;
