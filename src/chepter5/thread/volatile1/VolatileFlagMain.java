@@ -23,8 +23,8 @@ public class VolatileFlagMain {
 
     static class MyTask implements Runnable {
 
-        boolean runFlag = true;
-        // volatile boolean runFlag = true;
+        // boolean runFlag = true;
+        volatile boolean runFlag = true; // 캐시 메모리 무시하고 메인 메모리 직접 연결(조회)
 
         @Override
         public void run() {
