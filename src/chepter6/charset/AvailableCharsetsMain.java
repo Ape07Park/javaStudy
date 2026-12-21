@@ -1,6 +1,7 @@
 package chepter6.charset;
 
 import java.nio.charset.Charset;
+import java.nio.charset.StandardCharsets;
 import java.util.Set;
 import java.util.SortedMap;
 
@@ -28,6 +29,16 @@ public class AvailableCharsetsMain {
         }
 
         // UTF-8 문자로 조회
+        Charset charset2 = Charset.forName("UTF-8");
+        System.out.println("charset2 = " + charset2);
+
+        // UTF-8 상수로 조회
+        Charset charset3 = StandardCharsets.UTF_8;
+        System.out.println("charset3 = " + charset3);
+
+        // 시스템의 기본 Charset 조회
+        Charset defaultCharset = Charset.defaultCharset();
+        System.out.println("defaultCharset = " + defaultCharset);
 
     }
 }
